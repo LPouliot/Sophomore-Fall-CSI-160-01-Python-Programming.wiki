@@ -13,7 +13,8 @@
 > - Correctness
 > - Efficiency
 >
-> Please note that our definition did not mention anything to do with computers or with a particular programming language. In fact, an algorithm is not a program. A program is the concrete expression of an algorithm in a particular programming language.
+> Please note that our definition did not mention anything to do with computers or with a particular programming language. In fact, an algorithm is not a program. **A program is the concrete expression of an algorithm in a particular programming language.**
+> https://www.youtube.com/watch?v=CvSOaYi89B4&t=1s 
 
 ## **Setting up PyCharm EDU**
 
