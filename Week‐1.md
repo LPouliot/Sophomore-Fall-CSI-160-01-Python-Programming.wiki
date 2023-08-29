@@ -14,7 +14,8 @@
 > * _Efficiency_
 >
 > Please note that our definition did not mention anything to do with computers or with a particular programming language. In fact, an algorithm is not a program. **A program is the concrete expression of an algorithm in a particular programming language.**
-> https://www.youtube.com/watch?v=CvSOaYi89B4&t=1s 
+>
+> [What is an algorithm and why should you care?](https://www.youtube.com/watch?v=CvSOaYi89B4&t=1s)
 >
 >**Linear Search:** It will find the correct answer, but it is slow.  In the worst case, it would have taken 16 guesses to come up with the right answer.
 >
