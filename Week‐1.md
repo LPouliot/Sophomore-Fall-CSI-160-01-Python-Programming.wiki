@@ -30,12 +30,13 @@
 > - _Move forward until there is either a left or right turn or a dead end._
 > - _If there is a left or right turn, choose a random direction._
 > - _If you are at a dead end turn around_
-
-The advantage of this approach is:
-
-It is simple to specify and implement
-There is no “state” to remember. We don’t need to draw or look at drawn lines in the maze
-The disadvantage of this approach is that it may take a very long time!
+>
+> The advantage of this approach is:
+>
+> - _It is simple to specify and implement_
+> - _There is no “state” to remember. We don’t need to draw or look at drawn lines in the maze_
+> 
+> The disadvantage of this approach is that it may take **a very long time!**
 
 
 ## **Setting up PyCharm EDU**
