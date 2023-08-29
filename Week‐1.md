@@ -20,8 +20,8 @@
 >
 >**Binary Search:** By cutting the search space in half each time it would take 5 guesses in the worst possible case. This is the most efficient algorithm for this problem.
 
-### _**Algorithm for a Maze**_
-### _**Let's explore how we would design an algorithm for navigating a maze**_
+> ### _**Algorithm for a Maze**_
+> ### _**Let's explore how we would design an algorithm for navigating a maze**_
 
 >### Maze Solution #1 - The Random Approach
 >
@@ -38,6 +38,15 @@
 > 
 > The disadvantage of this approach is that it may take **a very long time!**
 
+> ### Maze solution #2 - Follow the right wall
+>
+> Another well-known algorithm for solving a maze is to follow the right wall (or alternatively, follow the left wall).
+>
+> Consider these instructions for the right wall follower algorithm:
+>
+> - _Go in a straight line until you encounter a junction or a dead-end._
+> - `At a junction, always go to the rightmost option from where you are currently facing.`
+> - _At a dead-end, turn around 180 degrees._
 
 ## **Setting up PyCharm EDU**
 
