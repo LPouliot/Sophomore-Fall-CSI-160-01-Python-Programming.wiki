@@ -56,14 +56,14 @@
 >
 > Charles Pierre Trémaux invented an algorithm for solving mazes. The algorithm is as follows: 
 >
-> * As you walk down the maze, draw a line on the path.
-> * At a dead end, turn around and walk back the way you came.
-> * At a junction you've not seen before, take any new path.
+> * _As you walk down the maze, draw a line on the path._
+> * _At a dead end, turn around and walk back the way you came._
+> * _At a junction you've not seen before, take any new path._
 > * At junction you have been to before: 
-> * If you are on a new path, turn back the way you came.
-> * If you are on a path you've marked before, take a new path if you can.
-> * Never go down a path already marked with two lines.
-> * When your path reaches a junction, you choose an exit.
+> * _If you are on a new path, turn back the way you came._
+> * _If you are on a path you've marked before, take a new path if you can._
+> * _Never go down a path already marked with two lines._
+> * _When your path reaches a junction, you choose an exit._
 
 ## **Setting up PyCharm EDU**
 
