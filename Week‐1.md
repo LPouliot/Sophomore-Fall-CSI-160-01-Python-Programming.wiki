@@ -1,6 +1,6 @@
 ## **Introductory Readings:**
-- [Why learn programming? And why python?](https://www.youtube.com/watch?v=SdH8fI1aNZA&t=13s)
-- [Why everyone should learn to code](https://blog.teamtreehouse.com/havent-started-programming-yet)
+* [Why learn programming? And why python?](https://www.youtube.com/watch?v=SdH8fI1aNZA&t=13s)
+* [Why everyone should learn to code](https://blog.teamtreehouse.com/havent-started-programming-yet)
 
 
 ## **Programming and Problem Solving**
@@ -10,8 +10,8 @@
 > An algorithm is a finite set of instructions that specify a sequence of operations to be carried out in order to solve a specific problem or class of problems.
 >
 > An algorithm consists of the logic behind a solution to a problem. In general, we judge an algorithm based on two criteria:
-> - _Correctness_
-> - _Efficiency_
+> * _Correctness_
+> * _Efficiency_
 >
 > Please note that our definition did not mention anything to do with computers or with a particular programming language. In fact, an algorithm is not a program. **A program is the concrete expression of an algorithm in a particular programming language.**
 > https://www.youtube.com/watch?v=CvSOaYi89B4&t=1s 
@@ -27,14 +27,14 @@
 >
 > It may seem like a crazy approach, but a viable algorithm can often include randomness. Consider this algorithm for solving a maze:
 >
-> - _Move forward until there is either a left or right turn or a dead end._
-> - _If there is a left or right turn, choose a random direction._
-> - _If you are at a dead end turn around_
+> * _Move forward until there is either a left or right turn or a dead end._
+> * _If there is a left or right turn, choose a random direction._
+> * _If you are at a dead end turn around_
 >
 > The advantage of this approach is:
 >
-> - _It is simple to specify and implement_
-> - _There is no “state” to remember. We don’t need to draw or look at drawn lines in the maze_
+> * _It is simple to specify and implement_
+> * _There is no “state” to remember. We don’t need to draw or look at drawn lines in the maze_
 > 
 > The disadvantage of this approach is that it may take **a very long time!**
 
@@ -44,13 +44,26 @@
 >
 > Consider these instructions for the right wall follower algorithm:
 >
-> - _Go in a straight line until you encounter a junction or a dead-end._
-> - _At a junction, always go to the rightmost option from where you are currently facing._
-> - _At a dead-end, turn around 180 degrees._
+> * _Go in a straight line until you encounter a junction or a dead-end._
+> * _At a junction, always go to the rightmost option from where you are currently facing._
+> * _At a dead-end, turn around 180 degrees._
 > 
 > The advantage of this algorithm is that it is probably faster than the random algorithm (efficiency) and there is nothing to remember.
 >
 > The disadvantage is that it doesn't work on every maze (correctness) and it can get stuck on "islands".
+
+> ### `Maze Solution #3 - Tremaux's Algorithm`
+>
+> Charles Pierre Trémaux invented an algorithm for solving mazes. The algorithm is as follows: 
+>
+> * As you walk down the maze, draw a line on the path.
+> * At a dead end, turn around and walk back the way you came.
+> * At a junction you've not seen before, take any new path.
+> * At junction you have been to before: 
+> * If you are on a new path, turn back the way you came.
+> * If you are on a path you've marked before, take a new path if you can.
+> * Never go down a path already marked with two lines.
+> * When your path reaches a junction, you choose an exit.
 
 ## **Setting up PyCharm EDU**
 
