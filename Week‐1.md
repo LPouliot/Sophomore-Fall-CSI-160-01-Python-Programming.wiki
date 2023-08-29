@@ -5,7 +5,7 @@
 
 ## **Programming and Problem Solving**
 
-> ### Algorithms
+> ### `Algorithms`
 >
 > An algorithm is a finite set of instructions that specify a sequence of operations to be carried out in order to solve a specific problem or class of problems.
 >
@@ -20,10 +20,10 @@
 >
 >**Binary Search:** By cutting the search space in half each time it would take 5 guesses in the worst possible case. This is the most efficient algorithm for this problem.
 
-> ### _**Algorithm for a Maze**_
-> ### _**Let's explore how we would design an algorithm for navigating a maze**_
+> ### `**Algorithm for a Maze**`
+> ### `**Let's explore how we would design an algorithm for navigating a maze**`
 
->### Maze Solution #1 - The Random Approach
+>### `Maze Solution #1 - The Random Approach`
 >
 > It may seem like a crazy approach, but a viable algorithm can often include randomness. Consider this algorithm for solving a maze:
 >
@@ -38,15 +38,19 @@
 > 
 > The disadvantage of this approach is that it may take **a very long time!**
 
-> ### Maze solution #2 - Follow the right wall
+> ### `Maze solution #2 - Follow the right wall`
 >
 > Another well-known algorithm for solving a maze is to follow the right wall (or alternatively, follow the left wall).
 >
 > Consider these instructions for the right wall follower algorithm:
 >
 > - _Go in a straight line until you encounter a junction or a dead-end._
-> - `At a junction, always go to the rightmost option from where you are currently facing.`
+> - _At a junction, always go to the rightmost option from where you are currently facing._
 > - _At a dead-end, turn around 180 degrees._
+> 
+> The advantage of this algorithm is that it is probably faster than the random algorithm (efficiency) and there is nothing to remember.
+>
+> The disadvantage is that it doesn't work on every maze (correctness) and it can get stuck on "islands".
 
 ## **Setting up PyCharm EDU**
 
