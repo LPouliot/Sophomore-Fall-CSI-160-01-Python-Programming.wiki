@@ -20,8 +20,8 @@
 >
 >**Binary Search:** By cutting the search space in half each time it would take 5 guesses in the worst possible case. This is the most efficient algorithm for this problem.
 
-> ### _**Algorithm for a Maze**_
-> ### _**Let's explore how we would design an algorithm for navigating a maze**_
+### _**Algorithm for a Maze**_
+### _**Let's explore how we would design an algorithm for navigating a maze**_
 
 >### Maze Solution #1 - The Random Approach
 >
