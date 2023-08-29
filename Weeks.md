@@ -1,6 +1,8 @@
 ## Week 1: Problem Solving and Algorithmic Thinking
 
-**Introductory Readings**
+**Introductory Readings:**
+- Why learn programming? ... and why python?
+- [Why everyone should learn to code](https://blog.teamtreehouse.com/havent-started-programming-yet)
 
 **Readings - Programming and Problem Solving**
 
