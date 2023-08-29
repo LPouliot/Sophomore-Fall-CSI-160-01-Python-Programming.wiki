@@ -10,8 +10,8 @@
 > An algorithm is a finite set of instructions that specify a sequence of operations to be carried out in order to solve a specific problem or class of problems.
 >
 > An algorithm consists of the logic behind a solution to a problem. In general, we judge an algorithm based on two criteria:
-> - Correctness
-> - Efficiency
+> - _Correctness_
+> - _Efficiency_
 >
 > Please note that our definition did not mention anything to do with computers or with a particular programming language. In fact, an algorithm is not a program. **A program is the concrete expression of an algorithm in a particular programming language.**
 > https://www.youtube.com/watch?v=CvSOaYi89B4&t=1s 
@@ -23,8 +23,19 @@
 > ### _**Algorithm for a Maze**_
 > ### _**Let's explore how we would design an algorithm for navigating a maze**_
 
-### Maze Solution #1 - The Random Approach
+>### Maze Solution #1 - The Random Approach
+>
+> It may seem like a crazy approach, but a viable algorithm can often include randomness. Consider this algorithm for solving a maze:
+>
+> - _Move forward until there is either a left or right turn or a dead end._
+> - _If there is a left or right turn, choose a random direction._
+> - _If you are at a dead end turn around_
 
+The advantage of this approach is:
+
+It is simple to specify and implement
+There is no “state” to remember. We don’t need to draw or look at drawn lines in the maze
+The disadvantage of this approach is that it may take a very long time!
 
 
 ## **Setting up PyCharm EDU**
