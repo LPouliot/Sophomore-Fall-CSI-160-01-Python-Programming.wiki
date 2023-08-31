@@ -6,4 +6,4 @@
 
 ## Google Notes during class:
 
-[Google Notes](https://docs.google.com/document/d/1OqlsFwAAeZwGhrOBBekfpAZjjyHrSaa-FuWSwcv6CNg/edit?pli=1)
+## [Google Notes](https://docs.google.com/document/d/1OqlsFwAAeZwGhrOBBekfpAZjjyHrSaa-FuWSwcv6CNg/edit?pli=1)
