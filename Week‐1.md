@@ -88,16 +88,16 @@
 >
 > If you are experienced with Python and strongly feel like you would prefer a different development environment, PyCharm is not required, but it is recommended for most students.  I will be using PyCharm in class and it is installed on all of the lab machines.
 
-> ### When you install Python:
+> ### `When you install Python:`
 >
 > Download and install version 3.9.X of Python.  The default settings will likely meet your needs.
 
-> ### When you install PyCharm:
+> ### `When you install PyCharm:`
 >
 > I recommend installing the professional version of PyCharm and not the EDU version (though either will technically work).  When creating projects in PyCharm, select to use Python 3.X and not Python 2.7 (use the version of Python that you installed earlier).
 
 
-> ### If you run into problems:
+> ### `If you run into problems:`
 >
 > Please first try to self-diagnose.  A simple google search can help immensely.  There is also [a discussion group to post a question for the class](https://champlain.instructure.com/courses/2087520/discussion_topics/12862066).
 
