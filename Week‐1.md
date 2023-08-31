@@ -81,4 +81,4 @@
 ## **Setting up PyCharm EDU**
 
 
-## **Assignments**
+## **Assignments: Maze Solving**
