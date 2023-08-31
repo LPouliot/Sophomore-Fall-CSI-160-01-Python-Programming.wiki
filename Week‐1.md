@@ -102,19 +102,19 @@
 > Please first try to self-diagnose.  A simple google search can help immensely.  There is also [a discussion group to post a question for the class](https://champlain.instructure.com/courses/2087520/discussion_topics/12862066).
 
 > ### `Installing PyCharm`
-
+>
 > (Make sure you have already installed Python before installing PyCharm)
-
+>
 > You have two choices when installing PyCharm:
-
+>
 > The Professional Version or the Community Edition.  As a student, you can get a free license to the professional version, and this is what I recommend (I recommend you avoid the EDU version):
-
+>
 > [https://www.jetbrains.com/pycharm/downloadLinks to an external site.](https://www.jetbrains.com/pycharm/download)
-
+>
 > You will need to apply for a license if you install the professional version (the license is free):
-
+>
 > [https://www.jetbrains.com/community/educationLinks to an external site.](https://www.jetbrains.com/community/education)
-
+>
 > Please note: You can use the professional version with a 1 month trial while you wait for your free license (which should only take a day or two).
 
 
