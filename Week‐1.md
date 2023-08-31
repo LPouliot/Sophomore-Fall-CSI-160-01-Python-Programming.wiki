@@ -78,7 +78,7 @@
 
 ## **Setting up PyCharm EDU**
 
-> ### PyCharm Setup and Installation
+> ### `PyCharm Setup and Installation`
 >
 > The next few pages will link to the downloads for Python and PyCharm. These are two separate programs, you need both!
 >
