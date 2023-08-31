@@ -76,9 +76,17 @@
 > [The beginning of the fictional story of how Basil the Wizard and Fabian enter a hedge maze and need to use algorithms to escape](https://blog.jamisbuck.org/2014/04/22/a-new-adventure.html#start)
 
 
-
-
 ## **Setting up PyCharm EDU**
+
+### PyCharm Setup and Installation
+
+> The next few pages will link to the downloads for Python and PyCharm. These are two separate programs, you need both!
+
+> Python is the programming language.  Python is an interpreted language and any code in Python needs to run on top of the Python interpreter.  
+
+> PyCharm is an IDE (Integrated Development Environment).  It is installed separately from Python.  You do not need PyCharm to run or write Python code.  Programmers have a choice of various development environments, but PyCharm is one of (if not) the most popular environment to develop in Python.  PyCharm is free for educational use. 
+
+> If you are experienced with Python and strongly feel like you would prefer a different development environment, PyCharm is not required, but it is recommended for most students.  I will be using PyCharm in class and it is installed on all of the lab machines.
 
 
 ## **Assignments: Maze Solving**
