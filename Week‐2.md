@@ -1,1 +1,4 @@
-j
+# Readings / Lectures
+***
+## **Python Introduction**
+
