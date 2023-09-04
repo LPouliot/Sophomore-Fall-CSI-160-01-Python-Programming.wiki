@@ -2,4 +2,4 @@
 
 ***
 
-## Week 2: Introduction to Python
+## Week 2: [Introduction to Python](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week%E2%80%902)
