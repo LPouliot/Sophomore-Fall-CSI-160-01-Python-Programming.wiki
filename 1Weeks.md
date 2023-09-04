@@ -2,4 +2,4 @@
 
 ***
 
-## Week 2:
+## Week 2: Introduction to Python
