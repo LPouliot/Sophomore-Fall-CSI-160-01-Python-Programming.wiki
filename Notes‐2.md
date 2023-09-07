@@ -168,6 +168,20 @@
 > ### Figure 1-2. spam = 42 is like telling the program, “The variable spam now has the integer value 42 in it.”
 >
 > ### For example, enter the following into the interactive shell:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/9a539502-9493-45f8-9b14-3d2ecbbd9be4)
+>
+> ### A variable is _initialized_ (or created) the first time a value is stored in it ➊. After that, you can use it in expressions with other variables and values ➋. When a variable is assigned a new value ➌, the old value is forgotten, which is why spam evaluated to 42 instead of 40 at the end of the example. This is called _overwriting_ the variable. Enter the following code into the interactive shell to try overwriting a string:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/b22ed633-9cbe-4675-ad57-02dbf12b43e0)
+
+
+> ### `Variable Names`
+>
+> 
+
+
+
 
 
 
