@@ -57,5 +57,25 @@
 >
 > The difference between programming and other creative activities is that when programming, you have all the raw materials you need in your computer; you don’t need to buy any additional canvas, paint, film, yarn, LEGO bricks, or electronic components. When your program is written, it can easily be shared online with the entire world.
 
+## **Python Basics**
+
+> ### `Python Basics`
+>
+> The Python programming language has a wide range of syntactical constructions, standard library functions, and interactive development environment features. >
+>
+> Fortunately, you can ignore most of that; you just need to learn enough to write some handy little programs. You will, however, have to learn some basic programming concepts before you can do anything. 
+>
+> Using the interactive shell is great for learning what basic Python instructions do, so give it a try as you follow along. You’ll remember the things you do much better than the things you only read.
+
+> ### `Entering Expressions into the Interactive Shell`
+>
+> A window with the >>> prompt should appear; that’s the interactive shell. Enter 2 + 2 at the prompt to have Python do some simple math.
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/3215c7dd-0004-4fb9-9b6a-ceed1710af99)
+> The window should now show some text like this:
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/4c438694-f1a0-4611-aba4-ace1678dd94c)
+> You can try it right here in this interactive console:
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/14eb4c31-6b1f-47ae-8496-44d46fd75c35)
+
+
 
 
