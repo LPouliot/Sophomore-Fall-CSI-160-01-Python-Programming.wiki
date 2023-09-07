@@ -1,12 +1,12 @@
 ## Week 1: Problem Solving and Algorithmic Thinking
-> [Notes ](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%901)
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%901)
 > 
 > This all includes everything including how to setup PyCharm EDU and the Maze assignment 
 
 ***
 
 ## Week 2: Introduction to Python
-> Notes 
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%902) 
 >
 > Assignments
 >
