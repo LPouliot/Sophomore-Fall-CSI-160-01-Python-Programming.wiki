@@ -178,7 +178,30 @@
 
 > ### `Variable Names`
 >
+> ### Table 1-3 has examples of legal variable names. You can name a variable anything as long as it obeys the following three rules:
+>
+> * ### It can be only one word.
+>
+> * ### It can use only letters, numbers, and the underscore (_) character.
+>
+> * ### It can’t begin with a number.
 > 
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/708c1716-950d-45e4-bb7c-cd75a43e70f9)
+>
+> ### Variable names are case-sensitive, meaning that spam, SPAM, Spam, and sPaM are four different variables. It is a Python convention to start your variables with a lowercase letter. This book uses camelcase for variable names instead of underscores; that is, variables lookLikeThis instead of looking_like_this.
+>
+> ### A good variable name describes the data it contains. Imagine that you moved to a new house and labeled all of your moving boxes as Stuff. You’d never find anything! The variable names, spam, eggs, and bacon are used as generic names for the examples in this course and in much of Python’s documentation (inspired by the Monty Python “Spam” sketch), but in your programs, a descriptive name will help make your code more readable.
+
+### `Integers and Floats Video`
+>
+> ### [Video Link](https://www.youtube.com/watch?v=khKv-8q7YmY)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/0e8afd9d-4546-4bc5-aece-4aa0fda06d81)
+> 
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/76ecd687-a042-4c78-969d-e8820ef5a00e)
+
+
+
 
 
 
