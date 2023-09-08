@@ -8,7 +8,7 @@
 ## Week 2: Introduction to Python
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%902) 
 >
-> Your First Program
+> [Your First Program](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/First-Program)
 >
 > Assignments
 >
