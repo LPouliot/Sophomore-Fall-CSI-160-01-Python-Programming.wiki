@@ -6,23 +6,22 @@
 
 ### Please include comments in your code to explain how it works
 
-### > An example program run might look like (have fun with this and be creative):
-### > ‘What is your name?’
-### > “Josh”
-### > ‘Thanks, Josh.  What is your favorite color?’
-### > “green”
-### > ‘Mine too.  Do you also like Ice Cream?’
-### > “No”
-### > ‘Josh, how old are you?’
-### > “40”
-### > ‘... and how many siblings do you have?’’
-### > “3”
-### > ‘That means you are one of 4 kid(s). Is green the favorite color of anyone else in your house?’
-### > "No"
-### > 'How old is on of your parents?'
-### > "75"
-### > 'That means they were likely 35 when they had you'
-
+> An example program run might look like (have fun with this and be creative):
+> ‘What is your name?’
+> “Josh”
+> ‘Thanks, Josh.  What is your favorite color?’
+> “green”
+> ‘Mine too.  Do you also like Ice Cream?’
+> “No”
+> ‘Josh, how old are you?’
+> “40”
+> ‘... and how many siblings do you have?’’
+> “3”
+> ‘That means you are one of 4 kid(s). Is green the favorite color of anyone else in your house?’
+> "No"
+> 'How old is on of your parents?'
+> "75"
+> 'That means they were likely 35 when they had you'
  
 
 ### Include the following header at the top of your file
