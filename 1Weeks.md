@@ -11,5 +11,7 @@
 > [Your First Program](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/First-Program)
 >
 > [Assignments](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-1)
->
-> Additional Programming Resources 
+
+***
+
+
