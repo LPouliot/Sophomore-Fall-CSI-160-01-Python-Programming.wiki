@@ -200,7 +200,7 @@
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/76ecd687-a042-4c78-969d-e8820ef5a00e)
 
-> ### 'Understanding Variable Types'
+> ### `Understanding Variable Types`
 >
 > [Link to Video](https://www.youtube.com/watch?v=KrToaEvDzdk)
 
