@@ -205,9 +205,15 @@
 > [Link to Video](https://www.youtube.com/watch?v=KrToaEvDzdk)
 
 
+> ### `Week 2: Supplemental Materials`
+>
+> ### Each semester students ask for additional resources.  Sometimes it helps to read a concept explained a different way.  Below you will find a few supplemental readings and resources... they are NOT needed to complete the assignments and reading them is not assigned.  They are a curated list of high quality resources if you are looking for alternative explanations of the week's topics.
 
-
-
+> ### `Other options:`
+>
+> ### [Think Python Chapters 1 & 2Links to an external site.](http://proquest.safaribooksonline.com.cobalt.champlain.edu/book/programming/python/9781491939406/1dot-the-way-of-the-program/a0000000591_html) - A different approach from a programming book.
+>
+> ### [CodeAcademy's Python lessonLinks to an external site.](https://www.codecademy.com/learn/python) - CodeAcademy provides a pretty, hands-on interactive lesson.  It is a similar experience to the self-paced exercises in PyCharm.  Unit 1 & 2 are the best fit for this week's materials.
 
 
 
