@@ -14,4 +14,11 @@
 
 ***
 
+##  Week 3 - Functions & Binary / Hex Number Systems
+> [Notes]
+>
+> [Assignments]
+
+***
+
 
