@@ -118,83 +118,83 @@
 
 ## The Integer, Floating-Point, and String Data Types
 
-> ### `The Integer, Floating-Point, and String Data Types`
+> `The Integer, Floating-Point, and String Data Types`
 > 
-> ### Remember, expressions are just values combined with operators, and they always evaluate down to a single value.
+> Remember, expressions are just values combined with operators, and they always evaluate down to a single value.
 > 
-> ### _A data type_ is a category for values, and every value belongs to exactly one data type. The most common data types in Python are listed in Table 1-2. The values -2 and 30, for example, are said to be _integer_ values. The integer (or int) data type indicates values that are whole numbers. Numbers with a decimal point, such as 3.14, are called _floating-point numbers_ (or floats). Note that even though the value 42 is an integer, the value 42.0 would be a floating-point number.
+> _A data type_ is a category for values, and every value belongs to exactly one data type. The most common data types in Python are listed in Table 1-2. The values -2 and 30, for example, are said to be _integer_ values. The integer (or int) data type indicates values that are whole numbers. Numbers with a decimal point, such as 3.14, are called _floating-point numbers_ (or floats). Note that even though the value 42 is an integer, the value 42.0 would be a floating-point number.
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/c026e6fb-37db-4993-91c2-8986bae3b442)
 >
-> ### Python programs can also have text values called _strings_, or strs (pronounced “stirs”). Always surround your string in single quote (') characters (as in 'Hello' or 'Goodbye cruel world!') so Python knows where the string begins and ends. You can even have a string with no characters in it, '', called a _blank string_. We will cover strings in more detail in later weeks.
+> Python programs can also have text values called _strings_, or strs (pronounced “stirs”). Always surround your string in single quote (') characters (as in 'Hello' or 'Goodbye cruel world!') so Python knows where the string begins and ends. You can even have a string with no characters in it, '', called a _blank string_. We will cover strings in more detail in later weeks.
 >
-> ### If you ever see the error message ( SyntaxError: EOL while scanning string literal ), you probably forgot the final single quote character at the end of the string, such as in this example:
+> If you ever see the error message ( SyntaxError: EOL while scanning string literal ), you probably forgot the final single quote character at the end of the string, such as in this example:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/ba80c116-0994-4fa9-bfbf-daf968df7318)
 
 
 > ### `String Concatenation and Replication`
 >
-> ### The meaning of an operator may change based on the data types of the values next to it. For example, + is the addition operator when it operates on two integers or floating-point values. However, when + is used on two string values, it joins the strings as the string concatenation operator. Enter the following into the interactive shell:
+> The meaning of an operator may change based on the data types of the values next to it. For example, + is the addition operator when it operates on two integers or floating-point values. However, when + is used on two string values, it joins the strings as the string concatenation operator. Enter the following into the interactive shell:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/9370cd1c-fde3-4e49-919a-c6beffcbaec6)
 >
-> ### The expression evaluates down to a single, new string value that combines the text of the two strings. However, if you try to use the + operator on a string and an integer value, Python will not know how to handle this, and it will display an error message.
+> The expression evaluates down to a single, new string value that combines the text of the two strings. However, if you try to use the + operator on a string and an integer value, Python will not know how to handle this, and it will display an error message.
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/10565d8e-fe94-4ea5-8314-edfe22ce49e2)
 >
-> ### The error message Can't convert 'int' object to str implicitly means that Python thought you were trying to concatenate an integer to the string 'Alice'. Your code will have to explicitly convert the integer to a string because Python cannot do this automatically. (We'll cover how to do this later on)
+> The error message Can't convert 'int' object to str implicitly means that Python thought you were trying to concatenate an integer to the string 'Alice'. Your code will have to explicitly convert the integer to a string because Python cannot do this automatically. (We'll cover how to do this later on)
 >
-> ### The * operator is used for multiplication when it operates on two integer or floating-point values. But when the * operator is used on one string value and one integer value, it becomes the string replication operator. Enter a string multiplied by a number into the interactive shell to see this in action.
+> The * operator is used for multiplication when it operates on two integer or floating-point values. But when the * operator is used on one string value and one integer value, it becomes the string replication operator. Enter a string multiplied by a number into the interactive shell to see this in action.
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/97d67c4b-d4b5-408f-865b-ca4a63ee2ca4)
 >
-> ### The expression evaluates down to a single string value that repeats the original a number of times equal to the integer value. String replication is a useful trick, but it’s not used as often as string concatenation.
+> The expression evaluates down to a single string value that repeats the original a number of times equal to the integer value. String replication is a useful trick, but it’s not used as often as string concatenation.
 >
-> ### The * operator can be used with only two numeric values (for multiplication) or one string value and one integer value (for string replication). Otherwise, Python will just display an error message.
+> #The * operator can be used with only two numeric values (for multiplication) or one string value and one integer value (for string replication). Otherwise, Python will just display an error message.
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/36cd299f-0f9e-46bf-9699-903e2aaf925d)
 >
-> ### It makes sense that Python wouldn’t understand these expressions: You can’t multiply two words, and it’s hard to replicate an arbitrary string a fractional number of times.
+> It makes sense that Python wouldn’t understand these expressions: You can’t multiply two words, and it’s hard to replicate an arbitrary string a fractional number of times.
 
 > ### `Storing Values in Variables`
 > 
-> ### A _variable_ is like a box in the computer’s memory where you can store a single value. If you want to use the result of an evaluated expression later in your program, you can save it inside a variable.
+> A _variable_ is like a box in the computer’s memory where you can store a single value. If you want to use the result of an evaluated expression later in your program, you can save it inside a variable.
 >
-> ### `Assignment Statements`
+> `Assignment Statements`
 > 
-> ### You’ll store values in variables with an _assignment statement._ An assignment statement consists of a variable name, an equal sign (called the _assignment operator_), and the value to be stored. If you enter the assignment statement spam = 42, then a variable named spam will have the integer value 42 stored in it.
+>  You’ll store values in variables with an _assignment statement._ An assignment statement consists of a variable name, an equal sign (called the _assignment operator_), and the value to be stored. If you enter the assignment statement spam = 42, then a variable named spam will have the integer value 42 stored in it.
 >
-> ### Figure 1-2. spam = 42 is like telling the program, “The variable spam now has the integer value 42 in it.”
+> Figure 1-2. spam = 42 is like telling the program, “The variable spam now has the integer value 42 in it.”
 >
-> ### For example, enter the following into the interactive shell:
+> For example, enter the following into the interactive shell:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/9a539502-9493-45f8-9b14-3d2ecbbd9be4)
 >
-> ### A variable is _initialized_ (or created) the first time a value is stored in it ➊. After that, you can use it in expressions with other variables and values ➋. When a variable is assigned a new value ➌, the old value is forgotten, which is why spam evaluated to 42 instead of 40 at the end of the example. This is called _overwriting_ the variable. Enter the following code into the interactive shell to try overwriting a string:
+> A variable is _initialized_ (or created) the first time a value is stored in it ➊. After that, you can use it in expressions with other variables and values ➋. When a variable is assigned a new value ➌, the old value is forgotten, which is why spam evaluated to 42 instead of 40 at the end of the example. This is called _overwriting_ the variable. Enter the following code into the interactive shell to try overwriting a string:
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/b22ed633-9cbe-4675-ad57-02dbf12b43e0)
 
 
 > ### `Variable Names`
 >
-> ### Table 1-3 has examples of legal variable names. You can name a variable anything as long as it obeys the following three rules:
+> Table 1-3 has examples of legal variable names. You can name a variable anything as long as it obeys the following three rules:
 >
-> * ### It can be only one word.
+> * It can be only one word.
 >
-> * ### It can use only letters, numbers, and the underscore (_) character.
+> * It can use only letters, numbers, and the underscore (_) character.
 >
-> * ### It can’t begin with a number.
+> * It can’t begin with a number.
 > 
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/708c1716-950d-45e4-bb7c-cd75a43e70f9)
 >
-> ### Variable names are case-sensitive, meaning that spam, SPAM, Spam, and sPaM are four different variables. It is a Python convention to start your variables with a lowercase letter. This book uses camelcase for variable names instead of underscores; that is, variables lookLikeThis instead of looking_like_this.
+> Variable names are case-sensitive, meaning that spam, SPAM, Spam, and sPaM are four different variables. It is a Python convention to start your variables with a lowercase letter. This book uses camelcase for variable names instead of underscores; that is, variables lookLikeThis instead of looking_like_this.
 >
-> ### A good variable name describes the data it contains. Imagine that you moved to a new house and labeled all of your moving boxes as Stuff. You’d never find anything! The variable names, spam, eggs, and bacon are used as generic names for the examples in this course and in much of Python’s documentation (inspired by the Monty Python “Spam” sketch), but in your programs, a descriptive name will help make your code more readable.
+> A good variable name describes the data it contains. Imagine that you moved to a new house and labeled all of your moving boxes as Stuff. You’d never find anything! The variable names, spam, eggs, and bacon are used as generic names for the examples in this course and in much of Python’s documentation (inspired by the Monty Python “Spam” sketch), but in your programs, a descriptive name will help make your code more readable.
 
 ### `Integers and Floats Video`
 >
-> ### [Video Link](https://www.youtube.com/watch?v=khKv-8q7YmY)
+> [Video Link](https://www.youtube.com/watch?v=khKv-8q7YmY)
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/0e8afd9d-4546-4bc5-aece-4aa0fda06d81)
 > 
@@ -207,13 +207,13 @@
 
 > ### `Week 2: Supplemental Materials`
 >
-> ### Each semester students ask for additional resources.  Sometimes it helps to read a concept explained a different way.  Below you will find a few supplemental readings and resources... they are NOT needed to complete the assignments and reading them is not assigned.  They are a curated list of high quality resources if you are looking for alternative explanations of the week's topics.
+> Each semester students ask for additional resources.  Sometimes it helps to read a concept explained a different way.  Below you will find a few supplemental readings and resources... they are NOT needed to complete the assignments and reading them is not assigned.  They are a curated list of high quality resources if you are looking for alternative explanations of the week's topics.
 
 > ### `Other options:`
 >
-> ### [Think Python Chapters 1 & 2Links to an external site.](http://proquest.safaribooksonline.com.cobalt.champlain.edu/book/programming/python/9781491939406/1dot-the-way-of-the-program/a0000000591_html) - A different approach from a programming book.
+>[Think Python Chapters 1 & 2Links to an external site.](http://proquest.safaribooksonline.com.cobalt.champlain.edu/book/programming/python/9781491939406/1dot-the-way-of-the-program/a0000000591_html) - A different approach from a programming book.
 >
-> ### [CodeAcademy's Python lessonLinks to an external site.](https://www.codecademy.com/learn/python) - CodeAcademy provides a pretty, hands-on interactive lesson.  It is a similar experience to the self-paced exercises in PyCharm.  Unit 1 & 2 are the best fit for this week's materials.
+> [CodeAcademy's Python lessonLinks to an external site.](https://www.codecademy.com/learn/python) - CodeAcademy provides a pretty, hands-on interactive lesson.  It is a similar experience to the self-paced exercises in PyCharm.  Unit 1 & 2 are the best fit for this week's materials.
 
 
 
