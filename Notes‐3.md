@@ -24,5 +24,9 @@
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/54c5a461-4c64-4b19-8b49-ecc87890951e)
 >
-> Pass arguments through a function. 
-
+> Pass arguments through a function. And Parameters (which seems to be in the def function in between the functions )
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/f82b91a3-63d6-4dbd-9928-826a1a0d7acb)
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/0c4b6492-bfaa-4d54-9d96-a7bf6a720f90)
+>
