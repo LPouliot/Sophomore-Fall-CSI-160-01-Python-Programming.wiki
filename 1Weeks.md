@@ -15,7 +15,7 @@
 ***
 
 ##  Week 3 - Functions & Binary / Hex Number Systems
-> [Notes]
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%903)
 >
 > [Assignments]
 
