@@ -2,13 +2,13 @@
 
 ## **Python Introduction**
 
-> ### `Python Intro`
+> ## `Python Intro`
 >
 > [Automate the Boring Stuff (Where this text comes from)](https://automatetheboringstuff.com/chapter0/)
 > 
 > A computer is like a Swiss Army knife that you can configure for countless tasks. Many people spend hours clicking and typing to perform repetitive tasks, unaware that the machine they’re using could do their job in seconds if they gave it the right instructions.
 
-> ### `What is Programming?`
+> ## `What is Programming?`
 >
 > _**Programming is simply the act of entering instructions for the computer to perform.**_ These instructions might crunch some numbers, modify text, look up information in files, or communicate with other computers over the Internet.
 >
@@ -33,7 +33,7 @@
 >
 > * If the passwords are not the same, the program prints Access denied to the screen
 
-> ### `What Is Python?`
+> ## `What Is Python?`
 >
 > Python refers to the Python programming language (with syntax rules for writing what is considered valid Python code) and the Python interpreter software that reads source code (written in the Python language) and performs its instructions.
 >
@@ -41,7 +41,7 @@
 >
 > The name Python comes from the surreal British comedy group Monty Python, not from the snake. Python programmers are affectionately called Pythonistas, and both Monty Python and Serpentine references usually pepper Python tutorials and documentation.
 
-> ### `Programmers Don’t Need to Know Much Math`
+> ## `Programmers Don’t Need to Know Much Math`
 >
 > Actually, most programming doesn’t require math beyond basic arithmetic. In fact, being good at programming isn’t that different from being good at solving Sudoku puzzles.
 >
@@ -51,7 +51,7 @@
 > 
 > Similarly, when debugging programs (that is, finding and fixing errors), you’ll patiently observe what the program is doing and find the cause of the bugs. And like all skills, the more you program, the better you’ll become.
 
-> ### `Programming Is a Creative Activity`
+> ## `Programming Is a Creative Activity`
 >
 > Programming is a creative task, somewhat like constructing a castle out of LEGO bricks. You start with a basic idea of what you want your castle to look like and inventory your available blocks. Then you start building. Once you’ve finished building your program, you can pretty up your code.
 >
@@ -59,7 +59,7 @@
 
 ## **Python Basics**
 
-> ### `Python Basics`
+> ## `Python Basics`
 >
 > The Python programming language has a wide range of syntactical constructions, standard library functions, and interactive development environment features. >
 >
@@ -118,7 +118,7 @@
 
 ## The Integer, Floating-Point, and String Data Types
 
-> `The Integer, Floating-Point, and String Data Types`
+> ## `The Integer, Floating-Point, and String Data Types`
 > 
 > Remember, expressions are just values combined with operators, and they always evaluate down to a single value.
 > 
@@ -133,7 +133,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/ba80c116-0994-4fa9-bfbf-daf968df7318)
 
 
-> ### `String Concatenation and Replication`
+> ## `String Concatenation and Replication`
 >
 > The meaning of an operator may change based on the data types of the values next to it. For example, + is the addition operator when it operates on two integers or floating-point values. However, when + is used on two string values, it joins the strings as the string concatenation operator. Enter the following into the interactive shell:
 >
@@ -157,7 +157,7 @@
 >
 > It makes sense that Python wouldn’t understand these expressions: You can’t multiply two words, and it’s hard to replicate an arbitrary string a fractional number of times.
 
-> ### `Storing Values in Variables`
+> ## `Storing Values in Variables`
 > 
 > A _variable_ is like a box in the computer’s memory where you can store a single value. If you want to use the result of an evaluated expression later in your program, you can save it inside a variable.
 >
@@ -176,7 +176,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/b22ed633-9cbe-4675-ad57-02dbf12b43e0)
 
 
-> ### `Variable Names`
+> ## `Variable Names`
 >
 > Table 1-3 has examples of legal variable names. You can name a variable anything as long as it obeys the following three rules:
 >
@@ -192,7 +192,7 @@
 >
 > A good variable name describes the data it contains. Imagine that you moved to a new house and labeled all of your moving boxes as Stuff. You’d never find anything! The variable names, spam, eggs, and bacon are used as generic names for the examples in this course and in much of Python’s documentation (inspired by the Monty Python “Spam” sketch), but in your programs, a descriptive name will help make your code more readable.
 
-### `Integers and Floats Video`
+> ## `Integers and Floats Video`
 >
 > [Video Link](https://www.youtube.com/watch?v=khKv-8q7YmY)
 >
@@ -205,11 +205,11 @@
 > [Link to Video](https://www.youtube.com/watch?v=KrToaEvDzdk)
 
 
-> ### `Week 2: Supplemental Materials`
+> ## `Week 2: Supplemental Materials`
 >
 > Each semester students ask for additional resources.  Sometimes it helps to read a concept explained a different way.  Below you will find a few supplemental readings and resources... they are NOT needed to complete the assignments and reading them is not assigned.  They are a curated list of high quality resources if you are looking for alternative explanations of the week's topics.
 
-> ### `Other options:`
+> ## `Other options:`
 >
 >[Think Python Chapters 1 & 2Links to an external site.](http://proquest.safaribooksonline.com.cobalt.champlain.edu/book/programming/python/9781491939406/1dot-the-way-of-the-program/a0000000591_html) - A different approach from a programming book.
 >
