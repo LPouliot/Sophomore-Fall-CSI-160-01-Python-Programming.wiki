@@ -2,7 +2,8 @@
 
 ## Functions
 
-> ### Introduction to Functions
+### Introduction to Functions
+>
 > Not doing anything yet but just leaving it blank for now 
 >
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/2b431454-b35b-4120-8f5e-d5986701be1a)
