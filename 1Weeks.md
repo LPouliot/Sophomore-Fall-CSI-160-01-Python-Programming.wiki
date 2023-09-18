@@ -10,15 +10,60 @@
 >
 > [Your First Program](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/First-Program)
 >
-> [Assignments](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-1)
+> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-1)
 
 ***
 
-##  Week 3 - Functions & Binary / Hex Number Systems
+##  Week 3: Functions & Binary / Hex Number Systems
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%903)
 >
-> [Assignments]
+> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-2)
 
 ***
 
+## Week 4: Decision Structures
+> [Notes]
+>
+> [Assignment]
 
+***
+
+## Week 5:
+> [Notes]
+>
+> [Assignment]
+
+***
+
+## Week 6:
+> [Notes]
+>
+> [Assignment]
+
+***
+
+## Week 7:
+> [Notes]
+>
+> [Assignment]
+
+***
+
+## Week 8:
+> [Notes]
+>
+> [Assignment]
+
+***
+
+## Week 9:
+> [Notes]
+>
+> [Assignment]
+
+***
+
+## Week 10:
+> [Notes]
+>
+> [Assignment]
