@@ -67,7 +67,7 @@
 >
 > Using the interactive shell is great for learning what basic Python instructions do, so give it a try as you follow along. You’ll remember the things you do much better than the things you only read.
 
-> ### `Entering Expressions into the Interactive Shell`
+> ## `Entering Expressions into the Interactive Shell`
 >
 > A window with the >>> prompt should appear; that’s the interactive shell. Enter 2 + 2 at the prompt to have Python do some simple math.
 >
