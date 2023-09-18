@@ -7,7 +7,7 @@
 
 ## **Programming and Problem Solving**
 
-> ### `Algorithms`
+> ## `Algorithms`
 >
 > An algorithm is a finite set of instructions that specify a sequence of operations to be carried out in order to solve a specific problem or class of problems.
 >
@@ -23,10 +23,10 @@
 >
 >**Binary Search:** By cutting the search space in half each time it would take 5 guesses in the worst possible case. This is the most efficient algorithm for this problem.
 
-> ### `Algorithm for a Maze`
-> ### `Let's explore how we would design an algorithm for navigating a maze`
+> ## `Algorithm for a Maze`
+> ## `Let's explore how we would design an algorithm for navigating a maze`
 
->### `Maze Solution #1 - The Random Approach`
+>## `Maze Solution #1 - The Random Approach`
 >
 > It may seem like a crazy approach, but a viable algorithm can often include randomness. Consider this algorithm for solving a maze:
 >
@@ -41,7 +41,7 @@
 > 
 > The disadvantage of this approach is that it may take **a very long time!**
 
-> ### `Maze solution #2 - Follow the right wall`
+> ## `Maze solution #2 - Follow the right wall`
 >
 > Another well-known algorithm for solving a maze is to follow the right wall (or alternatively, follow the left wall).
 >
@@ -55,7 +55,7 @@
 >
 > The disadvantage is that it doesn't work on every maze (correctness) and it can get stuck on "islands".
 
-> ### `Maze Solution #3 - Tremaux's Algorithm`
+> ## `Maze Solution #3 - Tremaux's Algorithm`
 >
 > Charles Pierre Trémaux invented an algorithm for solving mazes. The algorithm is as follows: 
 >
@@ -80,7 +80,7 @@
 
 ## **Setting up PyCharm EDU**
 
-> ### `PyCharm Setup and Installation`
+> ## `PyCharm Setup and Installation`
 >
 > The next few pages will link to the downloads for Python and PyCharm. These are two separate programs, you need both!
 >
@@ -90,20 +90,20 @@
 >
 > If you are experienced with Python and strongly feel like you would prefer a different development environment, PyCharm is not required, but it is recommended for most students.  I will be using PyCharm in class and it is installed on all of the lab machines.
 
-> ### `When you install Python:`
+> ## `When you install Python:`
 >
 > Download and install version 3.9.X of Python.  The default settings will likely meet your needs.
 
-> ### `When you install PyCharm:`
+> ## `When you install PyCharm:`
 >
 > I recommend installing the professional version of PyCharm and not the EDU version (though either will technically work).  When creating projects in PyCharm, select to use Python 3.X and not Python 2.7 (use the version of Python that you installed earlier).
 
 
-> ### `If you run into problems:`
+> ## `If you run into problems:`
 >
 > Please first try to self-diagnose.  A simple google search can help immensely.  There is also [a discussion group to post a question for the class](https://champlain.instructure.com/courses/2087520/discussion_topics/12862066).
 
-> ### `Installing PyCharm`
+> ## `Installing PyCharm`
 >
 > (Make sure you have already installed Python before installing PyCharm)
 >
