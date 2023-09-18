@@ -22,9 +22,9 @@
 ***
 
 ## Week 4: Decision Structures
-> [Notes]
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%904)
 >
-> [Assignment]
+> [Assignment]()
 
 ***
 
