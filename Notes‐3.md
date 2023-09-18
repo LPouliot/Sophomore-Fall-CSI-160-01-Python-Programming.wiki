@@ -72,6 +72,8 @@
 
 > ## [Built-In Functions](https://docs.python.org/3/library/functions.html)
 
+## Binary and Hexadecimal Numbers
+
 > ## `Binary Numbers`
 >
 > Everyone has heard that a computer is made up of "ones" and "zeros"... But what does this really mean? At its heart, a digital circuit is designed to accept only voltages of specific given values. 
