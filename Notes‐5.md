@@ -1,1 +1,46 @@
-# Decision Structures
+# Lists & Other Data types
+
+## `Lists`
+>
+> 
+
+
+## `Methods`
+>
+>
+
+
+## `Example Program - Magic 8 Ball`
+>
+>
+
+
+## `List-like Types: Strings and Tuples`
+>
+>
+
+
+## `Understanding Strings`
+>
+>
+
+
+## `References and Summary`
+>
+>
+
+
+## `Additional Techniques for Lists and Tuples`
+>
+>
+
+
+
+
+
+
+
+
+
+
+
