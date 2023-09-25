@@ -15,5 +15,5 @@ Include the following header at the top of your file
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/045e5751-4151-4671-9f2a-0054ed8912af)
 
 ***
-# Code Goes Under Here
+# Code Is in Code tab under Week3
 ***
