@@ -31,7 +31,7 @@
 ## Week 5:
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%905)
 >
-> [Assignment]
+> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-3)
 
 ***
 
