@@ -2,7 +2,7 @@
 
 ## Flow Control
 
-## `Flow Control Part One`
+## **Flow Control Part One**
 >
 > [Lesson 4 - Python Programming (Automate the Boring Stuff with Python)](https://www.youtube.com/watch?v=4XA9CKJJbr4)
 >
@@ -103,7 +103,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/0afcd998-7a72-427c-8f64-88f2c9257d0d)
 
 
-## Flow Control Part Two
+## **Flow Control Part Two**
 >
 > **Elements of Flow Control**
 >
@@ -223,7 +223,7 @@
 ![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/2a715403-d241-4bb9-958e-755c36819df9)
 
 
-> ## `Additional Resources`
+> ## **Additional Resources**
 >
 > For the following video covers the same material you read earlier from a different angle.  If you feel like you are still wrestling with conditional statements, it is worth watching. You should only watch until 9:26, we will cover the remaining content in later weeks
 >
