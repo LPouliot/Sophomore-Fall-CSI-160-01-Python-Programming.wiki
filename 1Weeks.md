@@ -28,27 +28,27 @@
 
 ***
 
-## Week 5:
+## Week 5: Lists & Other Data types
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%905)
 >
 > [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-3)
 
 ***
 
-## Week 6:
+## Week 6: Iterative Control Structures
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%906)
 >
 > [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-4)
 
 ***
 
-## Week 7:
+## Week 7: Review for Midterm
 > 
 > Review for Midterm
 
 ***
 
-## Week 8:
+## Week 8: Midterm Exam, Two Dimensional Lists
 > Midterm Week
 > 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%908)
@@ -57,8 +57,8 @@
 
 ***
 
-## Week 9:
-> [Notes]
+## Week 9: F-Strings, Imports, Functions In Depth
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%909)
 >
 > [Assignment]
 
