@@ -36,23 +36,22 @@
 ***
 
 ## Week 6:
-> [Notes]
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%906)
 >
-> [Assignment]
+> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-4)
 
 ***
 
 ## Week 7:
-> [Notes]
->
-> [Assignment]
+> 
+> Review for Midterm
 
 ***
 
 ## Week 8:
-> [Notes]
+> [Notes]()
 >
-> [Assignment]
+> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-5)
 
 ***
 
