@@ -49,7 +49,9 @@
 ***
 
 ## Week 8:
-> [Notes]()
+> Midterm Week
+> 
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%908)
 >
 > [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-5)
 
