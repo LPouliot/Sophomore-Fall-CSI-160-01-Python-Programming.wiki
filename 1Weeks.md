@@ -24,7 +24,7 @@
 ## Week 4: Decision Structures
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%904)
 >
-> [Weekly Lab]()
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab%E2%80%904)
 
 ***
 
