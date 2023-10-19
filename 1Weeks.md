@@ -10,35 +10,35 @@
 >
 > [Your First Program](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/First-Program)
 >
-> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-1)
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab%E2%80%902)
 
 ***
 
 ##  Week 3: Functions & Binary / Hex Number Systems
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%903)
 >
-> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-2)
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab%E2%80%903)
 
 ***
 
 ## Week 4: Decision Structures
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%904)
 >
-> [Assignment]()
+> [Weekly Lab]()
 
 ***
 
 ## Week 5: Lists & Other Data types
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%905)
 >
-> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-3)
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab%E2%80%905)
 
 ***
 
 ## Week 6: Iterative Control Structures
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%906)
 >
-> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-4)
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab%E2%80%906)
 
 ***
 
@@ -53,18 +53,18 @@
 > 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%908)
 >
-> [Assignment](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Assignment-5)
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab%E2%80%908-and-9)
 
 ***
 
 ## Week 9: F-Strings, Imports, Functions In Depth
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%909)
 >
-> [Assignment]
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab%E2%80%908-and-9)
 
 ***
 
 ## Week 10:
 > [Notes]
 >
-> [Assignment]
+> [Weekly Lab]
