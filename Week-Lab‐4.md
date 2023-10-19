@@ -23,6 +23,7 @@ This week's programming assignment includes 4 short programs:
 * * A Hebrew Leap Year (in modern times) depends on which year of the 19-year cycle we are in. The years of the 19 year cycle that are leap years are: 3, 6, 8, 11, 14, 17, and 19. To figure out which year of the cycle you're in, find the remainder of the current year when divided by 19. Important note: when you get the remainder, a remainder of 0 is the 19th year of the cycle, so remainders of 0, 3, 6, 8, 11, 14, and 17 are all leap years.
 
 For example, for the year 5779:
+
 `5779 % 19 = 3`
 >
 `5779 is year number 3 of the cycle and is therefore a leap year.`
