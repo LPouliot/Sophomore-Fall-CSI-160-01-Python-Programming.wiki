@@ -9,6 +9,7 @@ This week's programming assignment includes 4 short programs:
 
 
 `from random import randint`
+>
 `random_num = randint(0,9)`
 
 
@@ -23,6 +24,7 @@ This week's programming assignment includes 4 short programs:
 
 For example, for the year 5779:
 `5779 % 19 = 3`
+>
 `5779 is year number 3 of the cycle and is therefore a leap year.`
 
 
