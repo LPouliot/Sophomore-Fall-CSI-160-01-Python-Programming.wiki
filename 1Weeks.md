@@ -64,7 +64,7 @@
 
 ***
 
-## Week 10:
+## Week 10: Dictionaries, ASCII, Caesar Cypher
 > [Notes]
 >
 > [Weekly Lab]
