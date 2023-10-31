@@ -2,7 +2,7 @@
 
 # And more from the Fall Semester 
 
-### [Weeks](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/1Weeks)
+## [Weeks](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/1Weeks)
 
 ## Google Notes during class:
 
