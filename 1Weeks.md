@@ -67,39 +67,39 @@
 ## Week 10: Dictionaries, ASCII, Caesar Cypher
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%9010)
 >
-> [Weekly Lab]
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab-10-11)
 
 ***
 
 ## Week 11: 
 > [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%9011)
 >
-> [Weekly Lab]
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-Lab-10-11)
 
 ***
 
 ## Week 12: 
-> [Notes]
+> [Notes]()
 >
-> [Weekly Lab]
+> [Weekly Lab]()
 
 ***
 
 ## Week 13: 
-> [Notes]
+> [Notes]()
 >
-> [Weekly Lab]
+> [Weekly Lab]()
 
 ***
 
 ## Week 14: 
-> [Notes]
+> [Notes]()
 >
-> [Weekly Lab]
+> [Weekly Lab]()
 
 ***
 
 ## Week 15: 
-> [Notes]
+> [Notes]()
 >
-> [Weekly Lab]
+> [Weekly Lab]()
