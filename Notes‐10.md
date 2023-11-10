@@ -425,7 +425,45 @@
 >
 > Passing strip() the argument 'ampS' will tell it to strip occurences of a, m, p, and capital S from the ends of the string stored in spam. The order of the characters in the string passed to strip()does not matter: strip('ampS') will do the same thing as strip('mapS') orstrip('Spam').
 
+## Intro to ASCII
+>
+> Computers don’t only manipulate numbers; they also work with symbols, words, and documents. Now that we have ways to represent numbers as bits, we can use those numbers to represent other symbols.
+>
+> It’s fairly easy to represent the alphabet numerically; we just need to come to an agreement, or “convention,” on the encoding. For example, we might decide that 1 should mean “A”, 2 should mean “B”, and so forth. Or we could represent “A” with 42 and “B” with 97; as long as we are working entirely within our own computer system it doesn’t really matter.
+>
+> we want to send a document to a friend, it helps to have an agreement with more than just ourselves. Long ago, the American National Standards Institute (ANSI) published such an agreement, called ASCII (pronounced “as key” and standing for the American Standard Code for Information Interchange). It defined encodings for the upper- and lower-case letters, the numbers, and a selected set of special characters - which, not coincidentally, happen to be precisely the symbols printed on the keys of a standard U.S. keyboard.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/662dc0de-0bdb-4e16-8aa5-ce003c0599c6)
+>
+> Alternatively, you can use the Python function ord to find the numerical representation of any symbol. For example:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/cf4a4af7-18e6-42e0-911a-fa98df1ff39e)
+>
+> Why is the ordinal value of ‘9’ reported as 57? Keep in mind that the 9, in quotes, is just a character like the asterisk, a letter, or a punctuation symbol. It appears as character 57 in the ASCII convention. Incidentally, the inverse of ord is chr. Typing chr(42) will return an asterisk symbol and chr(57) will return the symbol ‘9’.
+>
+> Each character in ASCII can be represented by 7 bits.  Since a common byte in computers is 8 bits, "extended ASCII" was created that uses all 8 bits.  [You can find a table for ASCII hereLinks to an external site.](http://www.asciitable.com/).  Unfortunately, with only 7 bits, ASCII can only represent 128 different symbols.  ASCII was inherently built for English.  It cannot handle the character needs of other languages well.  It turns out that even 256 bits is not even nearly enough to hold all of the characters that modern computers need to handle.
 
 
+> ## `UNICODE`
+>
+> It may seem that 256 symbols is a lot, but it doesn’t provide for accented characters used in languages like French (Français), let alone the Cyrillic or Sanskrit alphabets or the many thousands of symbols used in Chinese and Japanese.
+>
+> To address that oversight, the International Standards Organization (ISO) eventually devised a system called Unicode, which can represent every character in every known language, with room for future growth. Because Unicode is somewhat wasteful of space for English documents, ISO also defined several “Unicode Transformation Formats” (UTF), the most popular of which is UTF-8.
+
+
+## Caesar Cypher
+>
+> Now we are going to bring together some very disparate topics; Character Sets and Python Loops. We will also be working with a larger python program. 
+>
+> The program will convert normal English into a secret code. Only someone who is knowledgeable about secret codes will be able to understand our secret messages.
+>
+> Because this program manipulates text to convert it into secret messages, you will learn several new functions and methods for manipulating strings. You will also learn how programs can do math with text strings just as it can with numbers.
+
+> ## `Cryptography`
+>
+> The science of writing secret codes is called **cryptography**. For thousands of years, cryptography has made secret messages that only the sender and recipient could read, even if someone captured the messenger and read the coded message. A secret code system is called a **cipher**. The cipher used by the program is called the Caesar cipher.
+>
+> In cryptography, we call the message that we want to be secret the plaintext. The plaintext could look like this:
+> * Hello there! The keys to the house are hidden under the flower pot.
 
 
