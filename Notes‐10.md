@@ -465,5 +465,104 @@
 >
 > In cryptography, we call the message that we want to be secret the plaintext. The plaintext could look like this:
 > * Hello there! The keys to the house are hidden under the flower pot.
+>
+> Converting the plaintext into the encoded message is called **encrypting** the plaintext. The plaintext is encrypted into the **ciphertext**. The ciphertext looks like random letters, and we cannot understand what the original plaintext was just by looking at the ciphertext. Here is the previous example encrypted into ciphertext:
+> * Yvccf kyviv! Kyv bvpj kf kyv yfljv riv yzuuve leuvi kyv wcfnvi gfk.
+>
+> But if you know about the cipher used to encrypt the message, you can decrypt the ciphertext back to the plaintext. (Decryption is the opposite of encryption.)
+>
+> Many ciphers also use keys. **Keys** are secret values that let you decrypt ciphertext that was encrypted using a specific cipher. Think of the cipher as being like a door lock. You can only unlock it with a particular key.
+>
+> If you are interested in writing cryptography programs, you may want to check out, “Hacking Secret Ciphers with Python”. It is free to download from http://inventwithpython.com/hacking.
+
+> ## `The Caesar Cipher`
+>
+> The key for the Caesar Cipher will be a number from 1 to 26. Unless you know the key (that is, know the number used to encrypt the message), you won’t be able to decrypt the secret code.
+>
+> The **Caesar Cipher** was one of the earliest ciphers ever invented. In this cipher, you encrypt a message by taking each letter in the message (in cryptography, these letters are called **symbols** because they can be letters, numbers, or any other sign) and replacing it with a “shifted” letter. If you shift the letter A by one space, you get the letter B. If you shift the letter A by two spaces, you get the letter C. Figure 14-1 is a picture of some letters shifted over by three spaces.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/84479093-cf0f-48f5-bd76-03fa32ef511b)
+>
+> To get each shifted letter, draw out a row of boxes with each letter of the alphabet. Then draw a second row of boxes under it, but start a certain number (this number is the key) of spaces over. After the letters at the end, wrap around back to the start of the boxes. Here is an example with the letters shifted by three spaces:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/9c1310c4-35cf-4ddc-86ce-1e221aae19ad)
+>
+> The number of spaces you shift is the key in the Caesar Cipher. The example above shows the letter translations for the key 3.
+> * If you encrypt the plaintext “Howdy” with a key of 3, then:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/09cd99f4-2169-4106-9ca5-5febdbabbe39)
+>
+> The ciphertext of “Hello” with key 3 becomes “Krzgb”.
+> 
+> We will keep any non-letter characters the same. To decrypt “Krzgb” with the key 3, we go from the bottom boxes back to the top:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/44c9d5e4-3c8b-4c10-a351-364f674cfe13)
+
+> ## `ASCII, and Using Numbers for Letters`
+>
+> How do we implement this shifting of the letters as code? We can do this by representing each letter as a number called an **ordinal**, and then adding or subtracting from this number to form a new ordinal (and a new letter). ASCII (pronounced “ask-ee” and stands for American Standard Code for Information Interchange) is a code that connects each character to a number between 32 and 126.
+>
+> The capital letters “A” through “Z” have the ASCII numbers 65 through 90. The lowercase letters “a” through “z” have the ASCII numbers 97 through 122. The numeric digits “0” through “9” have the ASCII numbers 48 through 57. Table 14-1 shows all the ASCII characters and ordinals.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/60d7ef34-8479-4fb2-a2f7-e21f6794a17b)
+>
+> So if you wanted to shift “A” by three spaces, you would do the following:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/485e669f-cd5f-4ff7-8483-d6a0006cd8f9)
+>
+> The chr() and ord() functions can convert between characters and ordinals.
+
+# `The chr() and ord() Functions`
+>
+> The chr() function (pronounced “char”, short for “character”) takes an integer ordinal and returns a single-character string. The ord() function (short for “ordinal”) takes a single-character string, and returns the integer ordinal value. 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/11681b16-67a0-4200-a166-bc9e7ee17056)
+>
+> On line 5, chr(65+8) evaluates to chr(73). If you look at the ASCII table, you can see that 73 is the ordinal for the capital letter “I”.
+>
+> On line 9, chr(ord('F')) evaluates to chr(70) which evaluates to 'F'. The ord() and chr() functions are the opposite of each other.
+
+> ## `Sample Run of Caesar Cipher`
+>
+> Here is a sample run of the Caesar Cipher program:
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/85ebd816-f19f-45a6-9425-3c460cd212a1)
+
+> ## `Source Code of Caesar Cipher`
+>
+> We will be developing the source code for the Caesar Cypher
+>
+### The isalpha() String Method
+>
+> The isalpha() string method will return True if the string is an uppercase or lowercase letter from A to Z. If the string contains any non-letter characters, then isalpha() will return False. 
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/9ab35fff-94f3-4448-9136-3406e658bc78)
+>
+> As you can see, 'Forty two'.isalpha() will return False because 'Forty two' has a space in it, which is a non-letter character. 'Fortytwo'.isalpha() returns True because it doesn’t have this space.
+>
+> '42'.isalpha() returns False because both '4' and '2' are non-letter characters. isalpha() only returns True if the string has only letter characters and isn’t blank.
+>
+### The isupper() and islower() String Methods
+>
+> The isupper() and islower() string methods (which are on line 24 and 29) work in a way that is similar to the isdigit() and isalpha() methods.
+>
+> isupper() will return True if the string it is called on contains at least one uppercase letter and no lowercase letters. islower() returns True if the string it is called on contains at least one lowercase letter and no uppercase letters. Otherwise these methods return False.
+>
+![image](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/assets/113251856/c4946cb8-a475-443a-ac1a-76deadd13006)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
