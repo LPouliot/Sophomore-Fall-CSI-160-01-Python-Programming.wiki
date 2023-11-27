@@ -78,10 +78,8 @@
 
 ***
 
-## Week 12: 
+## Week 12: Requests / JSON
 > [Notes]()
->
-> [Weekly Lab]()
 
 ***
 
