@@ -79,25 +79,23 @@
 ***
 
 ## Week 12: Requests / JSON
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%9012)
 
 ***
 
 ## Week 13: 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%9013)
 >
-> [Weekly Lab]()
+> [Weekly Lab](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Week-lab-12-13)
 
 ***
 
 ## Week 14: 
-> [Notes]()
+> [Notes](https://github.com/LPouliot/Sophomore-Fall-CSI-160-01-Python-Programming/wiki/Notes%E2%80%9014)
 >
-> [Weekly Lab]()
+> Final Project
 
 ***
 
 ## Week 15: 
-> [Notes]()
->
-> [Weekly Lab]()
+> Final Project
