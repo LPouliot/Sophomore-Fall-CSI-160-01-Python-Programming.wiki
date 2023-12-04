@@ -18,60 +18,60 @@ Here are some free APIs and datasets for you to consider:
 
 Datasets:
 
-``Kaggle is one of the best sources for open datasets. Sometimes the data is not well organized so you need to quickly get into the data and examine the layout.``
+Kaggle is one of the best sources for open datasets. Sometimes the data is not well organized so you need to quickly get into the data and examine the layout.
 
-``Search Kaggle.com: https://www.kaggle.com/datasets?sort=usability&fileType=json&sizeEnd=10%2CMB&page=2``
-``Links to an external site.``
+Search Kaggle.com: https://www.kaggle.com/datasets?sort=usability&fileType=json&sizeEnd=10%2CMB&page=2
+Links to an external site.
 
-``Examples:``
-``* Noble Prize Winners: https://www.kaggle.com/datasets/imdevskp/nobel-prize``
-``* Links to an external site.``
+Examples:
+* Noble Prize Winners: https://www.kaggle.com/datasets/imdevskp/nobel-prize
+* Links to an external site.
 
-``APIs:``
+APIs:
 
-``* Random User - Generate a random user``
-``* https://randomuser.me/documentation``
-``* Links to an external site.``
-``* Example: https://randomuser.me/api/``
-``* Links to an external site.``
+* Random User - Generate a random user
+* https://randomuser.me/documentation
+* Links to an external site.
+* Example: https://randomuser.me/api/
+* Links to an external site.
 
-``An API Of Ice and Fire - Game of Thrones database``
-``* https://anapioficeandfire.com/``
-``* Links to an external site.``
+An API Of Ice and Fire - Game of Thrones database
+* https://anapioficeandfire.com/
+* Links to an external site.
 
-``Star Trek API - Not fully developed free API for Star Trek data``
-``* http://stapi.co/api-documentation``
-``* Links to an external site.``
+Star Trek API - Not fully developed free API for Star Trek data
+* http://stapi.co/api-documentation
+* Links to an external site.
 
-``NASA - NASA APIs.  Does require authentication but you can use a demo key``
-``* https://api.nasa.gov/api.html#authentication``
-``* Links to an external site.``
+NASA - NASA APIs.  Does require authentication but you can use a demo key
+* https://api.nasa.gov/api.html#authentication
+* Links to an external site.
 
-``Weather Forecast (requires signing up for a free api key)``
-``* https://openweathermap.org/api``
-``* Links to an external site.``
+Weather Forecast (requires signing up for a free api key)
+* https://openweathermap.org/api
+* Links to an external site.
 
-``Dungeons and Dragons (2 options)``
-``* https://open5e.com/``
-``* Links to an external site.``
-``* https://api.open5e.com/``
-``* Links to an external site.``
-``* or``
-``* https://www.dnd5eapi.co/``
-``* Links to an external site.``
+Dungeons and Dragons (2 options)
+* https://open5e.com/
+* Links to an external site.
+* https://api.open5e.com/
+* Links to an external site.
+* or
+* https://www.dnd5eapi.co/
+* Links to an external site.
 
 
-``Gutendex - A Web API for the free books in Project Gutenberg (Massive library of not copyrighted works of literature)``
-``* https://gutendex.com/``
-``* Links to an external site.``
+Gutendex - A Web API for the free books in Project Gutenberg (Massive library of not copyrighted works of literature)
+* https://gutendex.com/
+* Links to an external site.
 
-``Pokemon API: ``
-``* https://pokeapi.co/docs/v2#info``
+Pokemon API: 
+* https://pokeapi.co/docs/v2#info
 
-``RapidAPI``
-``* This site acts as an intermediary giving you one place to look for apis and documentation on them.  Can be a positive or a negative depending on the situation.``
-``* https://rapidapi.com/``
-``* Links to an external site.``
+RapidAPI
+* This site acts as an intermediary giving you one place to look for apis and documentation on them.  Can be a positive or a negative depending on the situation.
+* https://rapidapi.com/
+* Links to an external site.
 
 
 
